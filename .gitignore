@@ -1,0 +1,9 @@
+dist/
+.DS_Store
+.claude/settings.local.json
+/fullcone/fullcone
+# Third-party binaries are not distributed with the source.  See
+# fullcone/PROVENANCE.md for where they come from.
+/fullcone/payload/*/*.ko
+/fullcone/payload/*/*.so
+/fullcone/tools/gostun
